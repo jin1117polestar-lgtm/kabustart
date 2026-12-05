@@ -142,6 +142,39 @@
         "meanrev": 0.334,
         "breakout": 0.3321
       }
+    },
+    {
+      "date": "2026-12-05",
+      "changes": [
+        {
+          "strategy": "trend",
+          "action": "adopted",
+          "old_valid_score": -1.01,
+          "new_valid_score": 1.01,
+          "new_params": {
+            "sma_short": 10,
+            "sma_long": 50,
+            "rsi_period": 14,
+            "rsi_buy_max": 70,
+            "rsi_sell_min": 75
+          }
+        },
+        {
+          "strategy": "meanrev",
+          "action": "kept",
+          "valid_score": -0.33
+        },
+        {
+          "strategy": "breakout",
+          "action": "kept",
+          "valid_score": -6.25
+        }
+      ],
+      "new_weights": {
+        "trend": 0.3338,
+        "meanrev": 0.3342,
+        "breakout": 0.332
+      }
     }
   ]
 }

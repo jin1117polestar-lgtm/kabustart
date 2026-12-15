@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-15",
   "mode": "paper",
-  "current_equity": 972380.0,
+  "current_equity": 975214.0,
   "initial_capital": 1000000,
-  "total_return_pct": -2.76,
+  "total_return_pct": -2.48,
   "radar": {
     "win_rate": 38.7,
-    "return": 45.4,
+    "return": 45.9,
     "dd_resilience": 89.4,
     "efficiency": 19.4,
     "stability": 89.5
@@ -375,6 +375,10 @@
     {
       "date": "2026-12-12",
       "equity": 972380.5
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 975213.5
     }
   ],
   "strategy_weights": {

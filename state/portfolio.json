@@ -13,7 +13,7 @@
       "avg_price": 3533.0,
       "strategy": "breakout",
       "entry_date": "2026-11-05",
-      "trail_stop": 3297.285714285714
+      "trail_stop": 3301.5714285714284
     },
     "6501.T": {
       "shares": 10,
@@ -955,7 +955,11 @@
     {
       "date": "2026-12-12",
       "equity": 972380.5
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 975213.5
     }
   ],
-  "last_run_date": "2026-12-12"
+  "last_run_date": "2026-12-15"
 }

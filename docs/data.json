@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "mode": "paper",
-  "current_equity": 975214.0,
+  "current_equity": 970936.0,
   "initial_capital": 1000000,
-  "total_return_pct": -2.48,
+  "total_return_pct": -2.91,
   "radar": {
-    "win_rate": 38.7,
-    "return": 45.9,
-    "dd_resilience": 89.4,
-    "efficiency": 19.4,
-    "stability": 89.5
+    "win_rate": 37.5,
+    "return": 45.2,
+    "dd_resilience": 89.0,
+    "efficiency": 19.2,
+    "stability": 89.4
   },
   "equity_curve": [
     {
@@ -379,6 +379,10 @@
     {
       "date": "2026-12-15",
       "equity": 975213.5
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 970935.5
     }
   ],
   "strategy_weights": {
@@ -387,13 +391,6 @@
     "breakout": 0.332
   },
   "positions": [
-    {
-      "ticker": "6758.T",
-      "shares": 13,
-      "avg_price": 4081.0,
-      "strategy": "breakout",
-      "entry_date": "2026-10-22"
-    },
     {
       "ticker": "7203.T",
       "shares": 15,
@@ -417,6 +414,15 @@
     }
   ],
   "recent_trades": [
+    {
+      "date": "2026-12-16",
+      "ticker": "6758.T",
+      "side": "SELL",
+      "shares": 13,
+      "price": 4038.0,
+      "strategy": "breakout",
+      "pnl": -559.0
+    },
     {
       "date": "2026-12-03",
       "ticker": "4063.T",
@@ -576,15 +582,6 @@
       "price": 5869.0,
       "strategy": "breakout",
       "pnl": -3616.0
-    },
-    {
-      "date": "2026-10-19",
-      "ticker": "9433.T",
-      "side": "SELL",
-      "shares": 19,
-      "price": 2944.0,
-      "strategy": "meanrev",
-      "pnl": 1691.0
     }
   ],
   "universe": [

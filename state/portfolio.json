@@ -1,13 +1,6 @@
 {
-  "cash": 771934.5,
+  "cash": 824428.5,
   "positions": {
-    "6758.T": {
-      "shares": 13,
-      "avg_price": 4081.0,
-      "strategy": "breakout",
-      "entry_date": "2026-10-22",
-      "trail_stop": 4089.714285714286
-    },
     "7203.T": {
       "shares": 15,
       "avg_price": 3533.0,
@@ -589,6 +582,15 @@
       "shares": 8,
       "price": 6186.0,
       "strategy": "trend"
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "6758.T",
+      "side": "SELL",
+      "shares": 13,
+      "price": 4038.0,
+      "strategy": "breakout",
+      "pnl": -559.0
     }
   ],
   "equity_curve": [
@@ -959,7 +961,11 @@
     {
       "date": "2026-12-15",
       "equity": 975213.5
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 970935.5
     }
   ],
-  "last_run_date": "2026-12-15"
+  "last_run_date": "2026-12-16"
 }

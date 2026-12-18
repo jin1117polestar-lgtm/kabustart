@@ -20,7 +20,7 @@
       "avg_price": 4189.0,
       "strategy": "breakout",
       "entry_date": "2026-12-17",
-      "trail_stop": 3502.714285714286
+      "trail_stop": 3543.9285714285716
     }
   },
   "history": [
@@ -986,7 +986,11 @@
     {
       "date": "2026-12-17",
       "equity": 974225.5
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 976037.5
     }
   ],
-  "last_run_date": "2026-12-17"
+  "last_run_date": "2026-12-18"
 }

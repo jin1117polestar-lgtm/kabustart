@@ -20,7 +20,7 @@
       "avg_price": 4189.0,
       "strategy": "breakout",
       "entry_date": "2026-12-17",
-      "trail_stop": 3727.0714285714284
+      "trail_stop": 3918.785714285714
     },
     "7203.T": {
       "shares": 15,
@@ -1028,7 +1028,11 @@
     {
       "date": "2026-12-23",
       "equity": 978397.5
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 980095.5
     }
   ],
-  "last_run_date": "2026-12-23"
+  "last_run_date": "2026-12-24"
 }

@@ -1,5 +1,5 @@
 {
-  "cash": 710409.5,
+  "cash": 659001.5,
   "positions": {
     "6501.T": {
       "shares": 10,
@@ -27,13 +27,20 @@
       "avg_price": 3573.0,
       "strategy": "breakout",
       "entry_date": "2026-12-22",
-      "trail_stop": 3426.1428571428573
+      "trail_stop": 3465.5714285714284
     },
     "9433.T": {
       "shares": 19,
       "avg_price": 2898.0,
       "strategy": "trend",
       "entry_date": "2026-12-22",
+      "trail_stop": null
+    },
+    "6758.T": {
+      "shares": 12,
+      "avg_price": 4284.0,
+      "strategy": "trend",
+      "entry_date": "2026-12-30",
       "trail_stop": null
     }
   },
@@ -638,6 +645,14 @@
       "shares": 19,
       "price": 2898.0,
       "strategy": "trend"
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "6758.T",
+      "side": "BUY",
+      "shares": 12,
+      "price": 4284.0,
+      "strategy": "trend"
     }
   ],
   "equity_curve": [
@@ -1036,7 +1051,11 @@
     {
       "date": "2026-12-25",
       "equity": 979055.5
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 982505.5
     }
   ],
-  "last_run_date": "2026-12-25"
+  "last_run_date": "2026-12-30"
 }

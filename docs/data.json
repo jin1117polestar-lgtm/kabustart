@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-02",
   "mode": "paper",
   "current_equity": 982506.0,
   "initial_capital": 1000000,
@@ -414,6 +414,10 @@
     },
     {
       "date": "2026-12-31",
+      "equity": 982505.5
+    },
+    {
+      "date": "2027-01-02",
       "equity": 982505.5
     }
   ],

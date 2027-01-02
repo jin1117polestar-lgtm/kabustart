@@ -1,7 +1,7 @@
 {
-  "trend": 0.3338,
-  "meanrev": 0.3342,
-  "breakout": 0.332,
+  "trend": 0.3339,
+  "meanrev": 0.3343,
+  "breakout": 0.3318,
   "daily_returns_log": {
     "trend": [
       0.0,
@@ -316,5 +316,5 @@
       0.0
     ]
   },
-  "updated": "2026-12-05"
+  "updated": "2027-01-02"
 }
